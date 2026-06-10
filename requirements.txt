@@ -1,0 +1,8 @@
+streamlit
+playwright
+requests
+beautifulsoup4
+lxml
+Pillow
+numpy
+openpyxl
